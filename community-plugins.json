@@ -1,0 +1,16 @@
+[
+  {
+    "id": "dashboard",
+    "name": "Dashboard",
+    "author": "buwon",
+    "description": "플러그인이 선언한 JSON으로 웹 화면을 그립니다.",
+    "npm": "@rig-works/dashboard"
+  },
+  {
+    "id": "systray",
+    "name": "Systray",
+    "author": "buwon",
+    "description": "시스템 트레이 아이콘과 메뉴를 제공합니다.",
+    "npm": "@rig-works/systray"
+  }
+]
