@@ -12,5 +12,12 @@
     "author": "buwon",
     "description": "시스템 트레이 아이콘과 메뉴를 제공합니다.",
     "npm": "@rig-works/systray"
+  },
+  {
+    "id": "anti-screensaver",
+    "name": "Anti Screensaver",
+    "author": "buwon",
+    "description": "주기적으로 키를 눌러 화면 보호기와 자동 잠금을 막습니다.",
+    "manifest": "https://github.com/trinitytime/rig-anti-screensaver/releases/latest/download/manifest.json"
   }
 ]
